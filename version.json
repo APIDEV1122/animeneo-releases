@@ -1,6 +1,6 @@
 {
-    "version":  "1.3.2",
-    "download_url":  "https://github.com/APIDEV1122/animeneo-releases/releases/download/v1.3.2/anime.exe",
-    "sha256":  "858946F44594FD91EB5441DC076712D7D98394BB6560119C16FC9331229E3A63",
+    "version":  "1.3.3",
+    "download_url":  "https://github.com/APIDEV1122/animeneo-releases/releases/download/v1.3.3/anime.exe",
+    "sha256":  "1535ADB44BF068DAFD0E8060EAF80483AC762FB3E8152314E71BFB19676621B0",
     "force_restart":  false
 }
