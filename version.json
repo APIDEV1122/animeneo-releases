@@ -1,13 +1,13 @@
 {
-    "version":  "1.3.3",
-    "download_url":  "https://github.com/APIDEV1122/animeneo-releases/releases/download/v1.3.3/anime.exe",
-    "sha256":  "6FA2430781EFA0CF61C2F49A905056843003F7D2C6490915A9823E9DD8AFC273",
+    "version":  "1.3.4",
+    "download_url":  "https://github.com/APIDEV1122/animeneo-releases/releases/download/v1.3.4/anime.exe",
+    "sha256":  "5550DE27B2440A56070AF13FF497ED6DD3D9CA56D062063DBF2761640FD62CE5",
     "force_restart":  false,
     "apk":  {
-                "version_code":  3,
-                "version_name":  "1.0.2",
-                "download_url":  "https://github.com/APIDEV1122/animeneo-releases/releases/download/v1.3.3/jkanime_neo.apk",
-                "sha256":  "8001C89585F1390FA1B1C383001432BD1184356B2AA93562225BCA28AFFA0BA1",
-                "notes":  "Actualizacion Anime Neo Mobile v1.0.2"
+                "version_code":  4,
+                "version_name":  "1.0.3",
+                "download_url":  "https://github.com/APIDEV1122/animeneo-releases/releases/download/v1.3.4/jkanime_neo.apk",
+                "sha256":  "D918E0262284CC4AB73969563F2168F6CFDC2AF02BC65E3BFBDEF3A3E922EDE8",
+                "notes":  "Actualizacion Anime Neo Mobile v1.0.3"
             }
 }

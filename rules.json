@@ -113,7 +113,7 @@
       "is_direct": true,
       "quality": "HD 1080p",
       "active_domains": ["mp4upload.com"],
-      "stream_regex": "(?:<(?:video|source)\\b[^>]*\\bsrc\\s*=|player\\.src\\(|src:|file:)\\s*['\"]((?:https?:)?//[^'\"]+\\.mp4[^'\"]*)['\"]",
+      "stream_regex": "(?:player\\.src\\(|src:|file:)\\s*['\"](https?://[^'\"]+\\.mp4[^'\"]*)['\"]",
       "referer": "https://www.mp4upload.com/",
       "unpack_packer": false
     },
