@@ -98,7 +98,7 @@
       "stream_type": "mp4",
       "is_direct": true,
       "quality": "HD 720p",
-      "active_domains": ["uqload.com", "uqload.to", "uqload.io", "uqload.net", "uqload.co", "uqload.ws"],
+      "active_domains": ["uqload.com", "uqload.to", "uqload.io", "uqload.net", "uqload.co", "uqload.ws", "uqload.vc", "uqload.cx"],
       "stream_regex": "sources:\\s*\\[['\"](https?://[^'\"]+\\.mp4[^'\"]*)['\"][^]]*\\]",
       "referer": "https://uqload.com/",
       "unpack_packer": true
@@ -113,7 +113,7 @@
       "is_direct": true,
       "quality": "HD 1080p",
       "active_domains": ["mp4upload.com"],
-      "stream_regex": "(?:player\\.src\\(|src:|file:)\\s*['\"](https?://[^'\"]+\\.mp4[^'\"]*)['\"]",
+      "stream_regex": "(?:<(?:video|source)\\b[^>]*\\bsrc\\s*=|player\\.src\\(|src:|file:)\\s*['\"]((?:https?:)?//[^'\"]+\\.mp4[^'\"]*)['\"]",
       "referer": "https://www.mp4upload.com/",
       "unpack_packer": false
     },
@@ -126,7 +126,7 @@
       "stream_type": "hls",
       "is_direct": true,
       "quality": "HD 1080p",
-      "active_domains": ["filemoon.sx", "filemoon.to", "filemoon.in", "byseko.com", "bysekuroik.com", "bysekoze.com", "filemooon.link"],
+      "active_domains": ["filemoon.sx", "filemoon.to", "filemoon.in", "byseko.com", "bysewihe.com", "bysekoze.com", "filemooon.link"],
       "stream_regex": "(?:file|sources):\\s*\\[?['\"](https?://[^'\"]+\\.m3u8[^'\"]*)['\"]",
       "referer": "https://filemoon.sx/",
       "unpack_packer": true
@@ -155,7 +155,7 @@
       "is_direct": true,
       "quality": "HD 720p",
       "active_domains": ["yourupload.com", "www.yourupload.com"],
-      "stream_regex": "(?:file|src):\\s*['\"](https?://[^'\"]+\\.mp4[^'\"]*)['\"]",
+      "stream_regex": "(?:file|src)\\s*:\\s*['\"]((?:https?:)?//[^'\"]+\\.mp4[^'\"]*)['\"]|property=['\"]og:video['\"][^>]*content=['\"]([^'\"]+)['\"]",
       "referer": "https://www.yourupload.com/",
       "unpack_packer": false
     },
@@ -196,9 +196,10 @@
       "stream_type": "mp4",
       "is_direct": true,
       "quality": "HD 720p",
-      "active_domains": ["doodstream.com", "dood.pm", "dood.ws", "dood.to", "dood.so", "doods.pro", "ds2play.com"],
+      "active_domains": ["doodstream.com", "dood.pm", "dood.ws", "dood.to", "dood.so", "doods.pro", "ds2play.com", "dsvplay.com", "d000d.com", "playmogo.com", "vide0.net", "d-s.io", "my3cloud.com", "myvidplay.com"],
       "normalize_regex": "dood(?:stream)?\\.(?:com|pm|ws|to|so|pro|la|cx)/[ed]/([a-zA-Z0-9]+)",
       "normalize_format": "https://dood.to/e/$1",
+      "referer": "https://my3cloud.com/",
       "unpack_packer": false
     },
     "zoplayer": {
@@ -254,7 +255,7 @@
       "quality": "HD 1080p",
       "active_domains": ["hexupload.net", "hexload.com"],
       "stream_regex": "['\"](https?://[^'\"]+\\.mp4[^'\"]*)['\"]",
-      "referer": "https://hexupload.net/",
+      "referer": "https://hexload.com/",
       "unpack_packer": false
     },
     "zillahls": {
